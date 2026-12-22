@@ -1,2 +1,3 @@
 *.bin binary
 version.json -text
+*.gz binary
