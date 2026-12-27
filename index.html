@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>BURTEC Études et Contrôles</title>
+<meta name="description" content="BURTEC Études et Contrôles, bureau d'études en Côte d'Ivoire : structures, fondations, hydraulique, ouvrages industriels, métrés, suivi de travaux et logiciels.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--ti:#d6dce4;--gr:#d0cece;--bl:#ddebf7;--ve:#e2efda;--ink:#000;--txt:#262626;--pale:#f2f2f2;--line:#a6a6a6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--txt);font:17px/1.5 "Source Sans 3",Calibri,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{color:var(--ink);line-height:1.15;margin:0;font-weight:700}
+h2{font-size:clamp(27px,2.6vw,34px);padding-bottom:12px;border-bottom:2px solid #000}
+h3{font-size:19px}p{margin:0}a{color:inherit}img{max-width:100%;display:block}
+.band{padding:clamp(44px,5vw,72px) max(5vw,18px)}.in{max-width:1200px;margin:auto}
+.pale{background:var(--pale)}.bleu{background:var(--bl)}.vert{background:var(--ve)}
+.lead{max-width:68ch;margin-top:18px}.note{font-size:15px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border:1px solid #000;background:#262626;color:#fff;font:600 17px "Source Sans 3",Calibri,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#000}.btn.ghost{background:#fff;color:#000}.btn.ghost:hover{background:var(--gr)}
+:focus-visible{outline:3px solid #1f5fa8;outline-offset:2px}
+table{width:100%;border-collapse:collapse;color:#000;font-variant-numeric:tabular-nums;background:#fff}
+th,td{border:1px solid #7f7f7f;padding:9px 12px;text-align:left;vertical-align:top}thead th{background:var(--gr);font-weight:700}
+.tit th{background:var(--ti);text-align:center!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:#fff;color:#000;border-bottom:1px solid #7f7f7f}
+header .in{display:flex;align-items:center;gap:26px;height:70px;padding:0 max(5vw,18px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo img{height:36px}.logo span{line-height:1.1}.logo small{display:block;font-weight:400;font-size:15px;margin-top:2px}
+nav{display:flex;gap:24px}nav a,header details a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header .btn{min-height:42px;padding:0 18px}
+header details{display:none;position:relative}summary{cursor:pointer}
+header summary{min-height:44px;display:flex;align-items:center;font-weight:600;list-style:none}
+header details div{position:absolute;right:0;top:54px;background:#fff;border:1px solid #7f7f7f;width:220px}
+header details a{display:block;padding:11px 18px;border-bottom:1px solid #d9d9d9}
+@media(max-width:1000px){nav{display:none}header details{display:block}}
+@media(max-width:520px){header .btn{display:none}}
+</style>
+<header><div class="in">
+<a class="logo" href="#accueil"><img src="img/logo.png" alt="" width="51" height="36"><span>BURTEC<small>Études et Contrôles</small></span></a>
+<nav aria-label="Navigation principale"><a href="#prestations">Prestations</a><a href="#mission">Mission</a><a href="#structure">Structures</a><a href="#industriel">Industrie</a><a href="#terrain">Terrain</a><a href="#devis">Métrés</a><a href="#logiciels">Logiciels</a></nav>
+<a class="btn" href="#contact">Demander une étude</a>
+<details id="menu"><summary>Menu</summary><div><a href="#prestations">Prestations</a><a href="#mission">Mission</a><a href="#structure">Structures</a><a href="#industriel">Industrie</a><a href="#terrain">Terrain</a><a href="#devis">Métrés</a><a href="#logiciels">Logiciels</a><a href="#contact">Contact</a></div></details>
+</div></header>
+
+<style>
+.hero{background:var(--ti)}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;min-height:min(600px,calc(100vh - 70px));max-width:none;padding-left:max(5vw,18px,calc(50vw - 600px))}
+.hero h1{font-size:clamp(31px,3.3vw,44px);text-wrap:balance}
+.hero p{font-size:19px;margin:18px 0 26px;max-width:46ch}.cta{display:flex;flex-wrap:wrap;gap:10px}
+.stage{position:relative;align-self:stretch;min-height:440px}
+#vue{position:absolute;inset:0 0 54px;touch-action:pan-y;cursor:grab;background:url(img/poster.webp) center/contain no-repeat}#vue.on{background:none}#vue:active{cursor:grabbing}#vue canvas{display:block}
+.modes{position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center;padding:0 12px}
+.modes button,.seg button{min-height:44px;padding:0 16px;border:1px solid #7f7f7f;margin-left:-1px;background:#fff;color:#000;font:400 16px "Source Sans 3",Calibri,Arial,sans-serif;cursor:pointer}
+.modes button[aria-pressed=true],.seg button[aria-pressed=true]{background:#262626;color:#fff}
+.hint{position:absolute;right:20px;top:14px;font-size:14px}
+@media(max-width:900px){.hero .in{grid-template-columns:1fr;padding:0;min-height:0}.hero .t{padding:40px max(5vw,18px) 6px}.stage{height:440px}}
+</style>
+<section class="hero" id="accueil"><div class="in">
+<div class="t"><h1>Études de structures, de génie civil et d'ouvrages industriels</h1>
+<p>BURTEC Études et Contrôles calcule, dessine et chiffre vos ouvrages en Côte d'Ivoire, puis en suit l'exécution.</p>
+<div class="cta"><a class="btn" href="#contact">Demander une étude</a><a class="btn ghost" href="#prestations">Voir les prestations</a></div></div>
+<div class="stage"><div id="vue" role="img" aria-label="Bâtiment R+2 en trois dimensions : architecture, structure et ferraillage"></div>
+<span class="hint">Bâtiment d'illustration. Glissez pour tourner.</span>
+<div class="modes" id="modes"><button type="button" data-m="struct" aria-pressed="true">Structure</button><button type="button" data-m="fer" aria-pressed="false">Ferraillage</button><button type="button" data-m="archi" aria-pressed="false">Architecture</button></div></div>
+</div></section>
+
+<style>
+#mods{margin-top:26px}#mods td:first-child,#mods tr:not(.tit) th:first-child{width:52px;text-align:center}#mods td:nth-child(2){font-weight:700;width:25%}#mods td:nth-child(4),#mods th:nth-child(4){width:29%}
+#mods tbody tr:nth-child(even) td{background:var(--pale)}
+@media(max-width:700px){#mods thead tr:last-child{display:none}#mods tbody tr{display:grid;grid-template-columns:40px 1fr;border:1px solid #7f7f7f;border-top:0}#mods td{border:0;padding:2px 12px;grid-column:2;width:auto!important}#mods td:first-child{grid-column:1;padding:10px 0;background:var(--gr)!important;grid-row:1/4}#mods td:nth-child(2){padding-top:10px}#mods td:nth-child(4){padding-bottom:10px;font-style:italic}#mods .tit,#mods thead{display:block}#mods .tit th{display:block}}
+</style>
+<section class="band" id="prestations"><div class="in"><h2>Prestations</h2>
+<p class="lead">Une mission peut porter sur l'ensemble du projet ou sur une seule de ces prestations.</p>
+<table id="mods"></table></div></section>
+
+<style>
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid #7f7f7f;background:#fff}
+.steps li{padding:0 14px 16px;border-left:1px solid #7f7f7f;font-size:16px;display:flex;flex-direction:column}.steps li:first-child{border-left:0}
+.steps h3{background:var(--gr);margin:0 -14px 12px;padding:9px 14px;border-bottom:1px solid #7f7f7f;font-size:17px}.steps small{margin-top:auto;padding-top:14px;font-size:16px;font-weight:700;color:#000}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.steps{grid-template-columns:1fr}.steps li{border-left:0}.steps li+li h3{border-top:1px solid #7f7f7f}}
+</style>
+<section class="band bleu" id="mission"><div class="in"><h2>Déroulement d'une mission</h2>
+<p class="lead">Chaque étape se termine par un document que vous validez avant la suivante.</p>
+<ol class="steps">
+<li><h3>Besoin</h3>Échange, visite du site, examen des documents disponibles.<small>Offre et délai</small></li>
+<li><h3>Hypothèses</h3>Normes, charges, matériaux, données de sol.<small>Note d'hypothèses</small></li>
+<li><h3>Calcul</h3>Modèle, combinaisons, dimensionnement.<small>Note de calcul</small></li>
+<li><h3>Plans</h3>Coffrage, ferraillage, détails, assemblages.<small>Plans PDF et DWG</small></li>
+<li><h3>Devis</h3>Métré, estimation, pièces de consultation.<small>DQE Excel, cahier des charges</small></li>
+<li><h3>Travaux</h3>Suivi de l'exécution et des réserves.<small>Comptes rendus</small></li>
+</ol></div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(26px,4vw,56px);align-items:start}
+.two ul{list-style:none;padding:0;margin:20px 0 0}.two li{padding:9px 0;border-bottom:1px solid var(--line)}.two li b{color:#000}
+.panel{background:#fff;border:1px solid #7f7f7f;padding:0 20px 20px}.panel>h3{background:var(--ti);margin:0 -20px 14px;padding:9px 20px;border-bottom:1px solid #7f7f7f;text-align:center;font-size:18px}
+.panel svg{width:100%;display:block}.panel text{font:400 15px "Source Sans 3",Calibri,Arial,sans-serif;fill:#000}
+.sl{display:grid;grid-template-columns:1fr 1fr;gap:20px}.sl output{font-weight:700}
+input[type=range]{width:100%;height:44px;accent-color:#404040;margin:0}
+.f{display:grid;grid-template-columns:1fr 1fr;margin-top:10px;border:1px solid #7f7f7f}.f div{padding:12px 14px;font-size:16px}.f div+div{border-left:1px solid #7f7f7f}
+.f b{display:block;font-size:20px;color:#000;margin-bottom:2px}
+@media(max-width:900px){.two{grid-template-columns:1fr}}@media(max-width:480px){.f{grid-template-columns:1fr}.f div+div{border-left:0;border-top:1px solid #7f7f7f}.panel{padding:0 14px 16px}.panel>h3{margin:0 -14px 14px}}
+</style>
+<section class="band pale" id="structure"><div class="in two">
+<div><h2>Notes de calcul</h2>
+<p class="lead">Chaque note donne les hypothèses, la formule, l'article de la norme et le résultat de la vérification.</p>
+<ul><li><b>Béton armé</b> : BAEL 91, Eurocode 2</li><li><b>Acier</b> : CM66, Eurocode 3</li><li><b>Bois</b> : Eurocode 5</li><li><b>Actions</b> : NV65, Eurocodes 0 et 1, combinaisons automatiques ou manuelles</li><li><b>Livrables</b> : note de calcul, plans de coffrage et de ferraillage, métré des aciers par diamètre</li></ul></div>
+<div class="panel"><h3>Poutre sur deux appuis simples</h3>
+<div class="sl" style="margin-top:14px"><label for="q">Charge q : <output id="oq"></output><input id="q" type="range" min="5" max="60" value="25"></label><label for="L">Portée L : <output id="oL"></output><input id="L" type="range" min="2" max="10" step="0.5" value="6"></label></div>
+<svg id="poutre" height="300" role="img" aria-label="Schéma de la poutre, moment fléchissant et effort tranchant"></svg>
+<div class="f"><div><b id="fM"></b>M₀ = q·L² / 8<br>moment maximal à mi-portée, en kN·m</div><div><b id="fV"></b>V₀ = q·L / 2<br>effort tranchant maximal aux appuis, en kN</div></div>
+<p class="note">q : charge uniforme en kN/m. L : portée en m. Exemple de résistance des matériaux, sans valeur de dimensionnement.</p></div>
+</div></section>
+
+<style>
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(210px,22vw,270px);overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;border:1px solid #7f7f7f}
+.gal figure{margin:0;display:flex;flex-direction:column;justify-content:space-between;scroll-snap-align:start;border-right:1px solid #7f7f7f;background:#fff}
+.gal img{height:190px;width:100%;object-fit:contain;padding:14px}.gal figcaption{background:var(--pale);border-top:1px solid #7f7f7f;padding:8px 12px;text-align:center}
+.gh{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end}.gh div:last-child{display:flex}
+.rd{width:46px;height:46px;border:1px solid #7f7f7f;margin-left:-1px;background:#fff;color:#000;font-size:19px;cursor:pointer}.rd:hover{background:var(--gr)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:26px}.cols p{margin-top:4px}
+@media(max-width:760px){.cols{grid-template-columns:1fr;gap:18px}.gh{grid-template-columns:1fr}}
+</style>
+<section class="band" id="industriel"><div class="in"><h2>Ouvrages industriels</h2><div class="gh"><div>
+<p class="lead">Pompes, ventilateurs, convoyeurs, cuves : la maquette 3D de la machine sert à dimensionner son massif, sa charpente et ses accès.</p></div>
+<div><button class="rd" id="gp" type="button" aria-label="Précédent">←</button><button class="rd" id="gn" type="button" aria-label="Suivant">→</button></div></div>
+<div class="gal" id="gal" tabindex="0" aria-label="Équipements de la bibliothèque"></div>
+<p class="note">Modèles 3D réalisés avec le logiciel BURTEC 2026 V2.</p>
+<div class="cols"><div><h3>Massifs et ancrages</h3><p>Stabilité, contraintes au sol, vibrations, ferraillage, tiges d'ancrage.</p></div><div><h3>Rétentions et réservoirs</h3><p>Voiles, radiers, étanchéité, poussées des liquides et des terres.</p></div><div><h3>Charpentes et supports</h3><p>Hangars, passerelles, racks de tuyauteries, assemblages et plans de fabrication.</p></div></div>
+</div></section>
+
+<section class="band vert" id="terrain"><div class="in two">
+<div><h2>Terrassements et réseaux</h2>
+<p class="lead">À partir du levé topographique, BURTEC implante l'ouvrage, étudie les écoulements et calcule les déblais et les remblais.</p>
+<ul><li><b>Terrain</b> : modèle numérique, courbes de niveau, pentes</li><li><b>Profils</b> : en long et en travers, avec tableau des cubatures</li><li><b>Hydraulique</b> : débits, sections de canaux et de caniveaux, bassins</li><li><b>Ouvrages</b> : dalots, buses, regards, murs de soutènement</li></ul></div>
+<div class="panel"><h3>Profil en travers</h3><svg id="profil" height="262" role="img" aria-label="Profil en travers : terrain naturel, plateforme, déblai et remblai"></svg>
+<div class="f" style="grid-template-columns:1fr"><div><b>V = L / 6 · (S₁ + 4·S₀ + S₂)</b>V : volume entre deux profils, en m³. L : distance entre les profils, en m. S₁, S₀, S₂ : surfaces au premier profil, au milieu et au second profil, en m². Formule prismoïdale.</div></div></div>
+</div></section>
+
+<style>
+#dqe{font-size:16px}#dqe th,#dqe td{padding:8px 10px;text-align:right}#dqe th:first-child,#dqe td:first-child{text-align:left}
+.lot td{background:var(--gr);font-weight:700}.st td{background:var(--bl);font-weight:700}.tg td{background:var(--ve);font-weight:700}
+.seg{display:flex;flex-wrap:wrap;margin:20px 0 16px 1px;row-gap:6px}
+@media(max-width:640px){#dqe{font-size:14px}#dqe th,#dqe td{padding:6px 5px}#dqe .pu{display:none}}
+</style>
+<section class="band pale" id="devis"><div class="in two">
+<div><h2>Métrés et devis</h2>
+<p class="lead">Les quantités sont relevées ouvrage par ouvrage. Le devis peut porter sur tout le projet ou sur une partie.</p>
+<ul><li><b>DQE et cadre quantitatif</b> : lots, chapitres, articles, récapitulatif</li><li><b>Déboursé sec</b> : matériaux, main-d'œuvre, matériel, marge</li><li><b>Consultation</b> : cahier des charges, CCTP, CCAP</li><li><b>Analyse des offres</b> : comparaison au cadre quantitatif, écarts et anomalies</li></ul></div>
+<div class="panel"><div class="seg" id="seg" role="group" aria-label="Périmètre du devis"></div><table id="dqe"></table><p class="note">Quantités et prix d'exemple, en FCFA.</p></div>
+</div></section>
+
+<style>
+.inst{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px;border:1px solid #7f7f7f}.inst>div+div{border-left:1px solid #7f7f7f}
+.inst h3{background:var(--gr);padding:9px 18px;border-bottom:1px solid #7f7f7f}.inst ul{margin:12px 0 16px;padding-left:36px}.inst li{margin:4px 0}
+.fmt{display:grid;grid-template-columns:auto 1fr;border:1px solid #7f7f7f;border-top:0}.fmt>*{padding:9px 18px}.fmt b{background:var(--pale);border-right:1px solid #7f7f7f}.fmt b:nth-of-type(2),.fmt span:nth-of-type(2){border-top:1px solid #7f7f7f}
+@media(max-width:760px){.inst{grid-template-columns:1fr}.inst>div+div{border-left:0;border-top:1px solid #7f7f7f}}
+</style>
+<section class="band" id="logiciels"><div class="in"><h2>Logiciels BURTEC</h2>
+<p class="lead"><b style="color:var(--ink)">BURTEC 2026 V2</b> réunit la maquette, le calcul, les plans et le devis. Il fonctionne sous Windows 10 et 11, sans connexion pour l'essentiel.</p>
+<div class="inst">
+<div><h3>Concevoir</h3><ul><li>Module BIM</li><li>Architecture</li><li>Dessin 2D et 3D</li></ul></div>
+<div><h3>Calculer</h3><ul><li>Structure : béton armé, acier, bois</li><li>Mécanique et tuyauterie</li><li>SIG, topographie, terrassements</li></ul></div>
+<div><h3>Gérer</h3><ul><li>Études économiques et DQE</li><li>Planning, achats et stocks</li><li>Analyse des offres</li></ul></div></div>
+<div class="fmt"><b>Import</b><span>DWG, DXF, PDF, image, IFC, LAS, listes de points CSV et TXT, Excel</span><b>Export</b><span>PDF, DWG, DXF, IFC, STEP, Excel, Word, KML</span></div></div></section>
+
+<style>
+form.panel{display:grid;grid-template-columns:1fr 1fr;gap:14px}form.panel>h3{grid-column:1/-1;margin-bottom:0}form label{color:#000;font-weight:600}.w{grid-column:1/-1}
+form input,form select,textarea{display:block;width:100%;margin-top:4px;min-height:46px;padding:9px 11px;border:1px solid #7f7f7f;border-radius:0;background:#fff;color:#000;font:400 17px "Source Sans 3",Calibri,Arial,sans-serif}textarea{min-height:110px;resize:vertical}
+#pret{grid-column:1/-1;background:var(--pale);border:1px solid #7f7f7f;padding:14px;color:#000}#pret pre{white-space:pre-wrap;font:16px/1.45 "Source Sans 3",Calibri,Arial,sans-serif;margin:0 0 12px;overflow-wrap:anywhere}#pret .btn{margin:0 8px 8px 0}
+@media(max-width:560px){form.panel{grid-template-columns:1fr}}
+footer{background:var(--gr);color:#000;font-size:16px;padding:22px max(5vw,18px);border-top:1px solid #7f7f7f}footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+</style>
+<section class="band" id="contact" style="background:var(--ti)"><div class="in two">
+<div><h2>Contact</h2><p class="lead">Pour une première réponse utile, joignez ce que vous avez déjà :</p>
+<ul><li><b>Plans</b> : architecte, état existant ou croquis coté</li><li><b>Sol</b> : rapport géotechnique, s'il existe</li><li><b>Site</b> : ville, quartier, photos</li><li><b>Délai</b> : date souhaitée de remise ou de démarrage</li></ul>
+<p style="margin-top:24px;font-size:18px;overflow-wrap:anywhere" id="adr"></p></div>
+<form class="panel" id="form"><h3>Demande d'étude</h3><label for="nom">Nom<input id="nom" required autocomplete="name"></label><label for="soc">Entreprise<input id="soc" autocomplete="organization"></label>
+<label for="tel">Téléphone<input id="tel" type="tel" autocomplete="tel"></label><label for="lieu">Lieu du projet<input id="lieu"></label>
+<label class="w" for="pre">Prestation<select id="pre"></select></label>
+<label class="w" for="msg">Votre projet<textarea id="msg" required></textarea></label>
+<button class="btn w" type="submit">Préparer la demande</button><div id="pret" hidden></div></form>
+</div></section>
+<footer><div class="in"><a class="logo" href="#accueil" style="margin:0"><img src="img/logo.png" alt="" width="51" height="36"><span>BURTEC<small>Études et Contrôles</small></span></a><span>© 2026 BURTEC Études et Contrôles. Tous droits réservés.</span></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),fr=(n,d=0)=>n.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>$('menu').open=false);
+
+/* Prestations */
+const M=[
+['Structures','Béton armé, charpente métallique, charpente bois : descente de charges, dimensionnement, assemblages.','Note de calcul, plans de coffrage et de ferraillage'],
+['Fondations et géotechnique','Semelles, radiers, pieux, soutènements, tassements, à partir du rapport de sol.','Note de calcul, plans de fondation'],
+['Hydraulique et VRD','Canaux, caniveaux, bassins, dessableurs, drainage, voirie et réseaux divers.','Note hydraulique, profils, plans'],
+['Ouvrages industriels','Massifs de machines, cuvettes de rétention, supports de tuyauterie, dallages, hangars.','Note de calcul, plans d\'ensemble et de détail'],
+['Métrés, devis et appels d\'offres','Relevé des quantités, estimation, consultation des entreprises, analyse des offres.','DQE, cadre quantitatif, cahier des charges'],
+['Suivi de travaux','Maîtrise d\'œuvre, assistance à maîtrise d\'ouvrage, planning et réunions de chantier.','Planning, comptes rendus'],
+['Logiciels d\'ingénierie','Logiciels de calcul, de dessin et de gestion pour le génie civil et la mécanique.','Installateur, mises à jour'],
+['Formation technique','Calcul de structures, lecture de plans, métré, prise en main des logiciels BURTEC.','Support de cours']];
+$('mods').innerHTML='<thead><tr class="tit"><th colspan="4">Prestations de BURTEC Études et Contrôles</th></tr><tr><th>N°</th><th>Désignation</th><th>Contenu</th><th>Documents remis</th></tr></thead><tbody>'+M.map((m,i)=>`<tr><td>${i+1}</td><td>${m[0]}</td><td>${m[1]}</td><td>${m[2]}</td></tr>`).join('')+'</tbody>';
+$('pre').innerHTML=[...M.map(m=>m[0]),'Autre demande'].map(x=>`<option>${x}</option>`).join('');
+
+/* Bibliothèque */
+const G=[['pompe-monobloc-b','Groupe motopompe'],['vanne-membrane-a','Vanne à membrane'],['ventilo-a','Ventilateur centrifuge'],['motoreducteur-a','Motoréducteur'],['clapet-b','Vanne à brides à levier'],['cuve-h-a','Cuve horizontale'],['convbande-incline-a','Convoyeur à bande incliné'],['grappin-b','Grappin'],['filtre-y-b','Filtre à tamis en Y'],['vis-pas-progressif-a','Convoyeur à vis'],['bride-b','Bride à collerette'],['tremie-ronde-a','Trémie'],['coude-b','Coude à souder']];
+$('gal').innerHTML=G.map(g=>`<figure><img src="img/${g[0]}.webp" alt="${g[1]}, vue 3D"><figcaption>${g[1]}</figcaption></figure>`).join('');
+const gl=d=>$('gal').scrollBy({left:d*$('gal').clientWidth*.8,behavior:'smooth'});$('gp').onclick=()=>gl(-1);$('gn').onclick=()=>gl(1);
+$('gal').onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();gl(e.key==='ArrowRight'?1:-1)}};
+
+/* Poutre */
+function poutre(){
+ const s=$('poutre'),W=s.clientWidth||500,q=+$('q').value,L=+$('L').value,a=34,b=W-34,w=b-a,m=q*L*L/8,v=q*L/2;
+ $('oq').textContent=fr(q)+' kN/m';$('oL').textContent=fr(L,1)+' m';$('fM').textContent=fr(m,1)+' kN·m';$('fV').textContent=fr(v,1)+' kN';
+ const hm=18+44*Math.sqrt(m/750),hv=8+26*v/300;let o='';const n=Math.max(7,Math.round(w/42)),t=14+q/60*20;
+ for(let i=0;i<=n;i++){const x=a+w*i/n;o+=`<path d="M${x} ${62-t}V58M${x-4} 52l4 8 4-8" fill="none" stroke="#404040" stroke-width="2"/>`}
+ let p=`M${a} 132`;for(let i=0;i<=40;i++){const x=i/40;p+=`L${a+w*x} ${132+4*hm*x*(1-x)}`}
+ o+=`<path d="M${a} ${62-t}H${b}" stroke="#404040" stroke-width="2"/><rect x="${a}" y="62" width="${w}" height="16" fill="#262626"/><path d="M${a} 78l-11 18h22zM${b} 78l-11 18h22z" fill="#7f7f7f"/>
+ <path d="${p}Z" fill="#ddebf7" stroke="#2f5b87" stroke-width="2"/><text x="${W/2}" y="125" text-anchor="middle">Moment fléchissant M</text>
+ <path d="M${a} 252V${252-hv}L${b} ${252+hv}V252Z" fill="#d0cece" stroke="#404040" stroke-width="2"/><text x="${b}" y="238" text-anchor="end">Effort tranchant V</text>`;
+ s.innerHTML=o}
+$('q').oninput=$('L').oninput=poutre;
+
+/* Profil en travers */
+function profil(){
+ const s=$('profil'),W=s.clientWidth||500,X=x=>20+(W-40)*x/40,Y=z=>216-z*24,tn=x=>1.6+x*.115+.45*Math.sin(x*.32),pf=4,N=160;
+ const pj=x=>{const l=10,r=30;if(x<l){const z=pf-(l-x)/1.5;return z<tn(x)?tn(x):z}if(x>r){const z=pf+(x-r);return z>tn(x)?tn(x):z}return pf};
+ let D='',R='',sd=0,sr=0;
+ for(let i=0;i<N;i++){const x=40*i/N,y=40*(i+1)/N,d0=tn(x)-pj(x),d1=tn(y)-pj(y),k=(d0+d1)/2*(y-x);if(Math.abs(d0)+Math.abs(d1)<1e-6)continue;
+  const P=`M${X(x)} ${Y(tn(x))}L${X(y)} ${Y(tn(y))}L${X(y)} ${Y(pj(y))}L${X(x)} ${Y(pj(x))}Z`;if(k>0){D+=P;sd+=k}else{R+=P;sr-=k}}
+ const ln=f=>Array.from({length:N+1},(_,i)=>(i?'L':'M')+X(40*i/N)+' '+Y(f(40*i/N))).join('');
+ s.innerHTML=`<path d="${ln(x=>Math.min(tn(x),pj(x)))}L${X(40)} 250H${X(0)}Z" fill="#ededed"/><path d="${D}" fill="#a6a6a6" stroke="#a6a6a6" stroke-width=".6"/><path d="${R}" fill="#9dc3e6" stroke="#9dc3e6" stroke-width=".6"/>
+ <path d="${ln(tn)}" fill="none" stroke="#000" stroke-width="2.500"/><path d="${ln(pj)}" fill="none" stroke="#262626" stroke-width="2.500"/>
+ <text x="${X(0)}" y="26">Terrain naturel</text><path d="M${X(2)} 34V${Y(tn(2))-3}" stroke="#000"/><text x="${X(20)}" y="58" text-anchor="middle">Plateforme</text><path d="M${X(20)} 66V${Y(pf)-3}" stroke="#262626"/>
+ <text x="${X(11)}" y="238">Remblai ${fr(sr,1)} m²</text><text x="${X(40)}" y="238" text-anchor="end">Déblai ${fr(sd,1)} m²</text>`}
+
+/* Devis */
+const D=[['Gros œuvre',[['Béton de propreté','m³',85000,2.4,0,0],['Béton armé, semelles','m³',185000,8.1,0,0],['Béton armé, poteaux','m³',210000,1.08,1.89,1.89],['Béton armé, dalles','m³',195000,0,16.2,16.2]]],['Maçonnerie',[['Agglos creux de 15 cm','m²',9500,0,93,93],['Enduit au mortier','m²',3800,0,186,186]]]],Pm=['Tout le projet','Fondations','Rez-de-chaussée','Étage 1'];
+function devis(k){
+ $('seg').innerHTML=Pm.map((p,i)=>`<button type="button" aria-pressed="${i===k}">${p}</button>`).join('');[...$('seg').children].forEach((b,i)=>b.onclick=()=>{devis(i);$('seg').children[i].focus()});
+ let T=0,n=0;const body=D.map(l=>{let t=0;const r=l[1].map(a=>{const q=k?a[2+k]:a[3]+a[4]+a[5];if(!q)return'';const c=Math.round(q*a[2]);t+=c;return`<tr><td>${a[0]}</td><td>${fr(q,2)}</td><td>${a[1]}</td><td class="pu">${fr(a[2])}</td><td>${fr(c)}</td></tr>`}).join('');if(!t)return'';T+=t;n++;
+  return`<tr class="lot"><td>Lot ${n} : ${l[0]}</td><td></td><td></td><td class="pu"></td><td></td></tr>${r}<tr class="st"><td>Total lot ${n}</td><td></td><td></td><td class="pu"></td><td>${fr(t)}</td></tr>`}).join('');
+ $('dqe').innerHTML=`<thead><tr class="tit"><th colspan="5">Devis quantitatif estimatif : ${Pm[k].toLowerCase()}</th></tr><tr><th>Désignation</th><th>Quantité</th><th>U</th><th class="pu">P.U</th><th>Total</th></tr></thead><tbody>${body}<tr class="tg"><td>Total général HT</td><td></td><td></td><td class="pu"></td><td>${fr(T)}</td></tr></tbody>`}
+devis(0);
+const ro=new ResizeObserver(()=>{poutre();profil()});ro.observe($('poutre'));ro.observe($('profil'));poutre();profil();
+
+/* Adresse de l'entreprise : à renseigner ici une seule fois, elle s'affiche alors partout */
+const MAIL='';
+$('adr').innerHTML=(MAIL?`<a href="mailto:${MAIL}">${MAIL}</a>`:'Adresse e-mail BURTEC : à venir')+"<br>Côte d'Ivoire";
+$('form').onsubmit=e=>{e.preventDefault();
+ const v=i=>$(i).value||'non précisé',t=`Bonjour,\n\nPrestation : ${v('pre')}\nLieu du projet : ${v('lieu')}\n\n${$('msg').value}\n\nNom : ${v('nom')}\nEntreprise : ${v('soc')}\nTéléphone : ${v('tel')}`,p=$('pret');
+ p.innerHTML='<pre></pre>'+(MAIL?'<a class="btn">Ouvrir ma messagerie</a>':'')+'<button type="button" class="btn ghost">Copier le texte</button><p class="note" role="status"></p>';
+ const n=p.querySelector('.note');n.textContent=MAIL?`Envoyez ce message à ${MAIL}.`:"La demande n'est pas encore envoyée : l'adresse e-mail de BURTEC n'est pas en service.";
+ p.querySelector('pre').textContent=t;if(MAIL)p.querySelector('a').href=`mailto:${MAIL}?subject=${encodeURIComponent('Demande : '+v('pre'))}&body=${encodeURIComponent(t)}`;
+ p.querySelector('button').onclick=()=>navigator.clipboard.writeText(t).then(()=>n.textContent='Texte copié.',()=>n.textContent='Copie refusée par le navigateur : sélectionnez le texte ci-dessus.');
+ p.hidden=false;p.scrollIntoView({block:'nearest'})};
+}
+</script>
+<script>
+/* Bâtiment 3D : trames de 5 m x 4,5 m, trois niveaux de 3 m */
+try{
+const box=document.getElementById('vue'),T=THREE,sc=new T.Scene(),cam=new T.PerspectiveCamera(32,1,1,200),re=new T.WebGLRenderer({antialias:true,alpha:true});
+re.setPixelRatio(Math.min(devicePixelRatio,2));re.shadowMap.enabled=true;re.shadowMap.type=T.PCFSoftShadowMap;re.outputEncoding=T.sRGBEncoding;box.appendChild(re.domElement);
+sc.add(new T.HemisphereLight(0xffffff,0x6d7fa5,.62));const su=new T.DirectionalLight(0xffffff,.85);su.position.set(16,26,18);su.castShadow=true;su.shadow.mapSize.set(2048,2048);Object.assign(su.shadow.camera,{left:-18,right:18,top:18,bottom:-18,far:70});su.shadow.bias=-.0006;su.shadow.normalBias=.03;sc.add(su);
+const mat=(c,o)=>new T.MeshStandardMaterial(Object.assign({color:new T.Color(c).convertSRGBToLinear(),roughness:.85},o)),g={};['archi','struct','fer','sol'].forEach(k=>sc.add(g[k]=new T.Group()));
+const trait=new T.LineBasicMaterial({color:0x3a3a3a,transparent:true,opacity:.75});const bx=(G,m,x,y,z,w,h,d)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;G.add(o);if(w*h*d>.02)o.add(new T.LineSegments(new T.EdgesGeometry(o.geometry),trait));return o};
+const XA=[-7.5,-2.5,2.5,7.5],ZA=[-4.5,0,4.5],H=3,beton=mat(0xd2d0ce),mur=mat(0xf7f7f5),murO=mat(0xd0cece),vitre=mat(0x9fb9d1,{roughness:.2}),cadre=mat(0x5a5f66),bois=mat(0x8c8a86);
+/* structure */
+XA.forEach(x=>ZA.forEach(z=>{bx(g.struct,beton,x,-1.35,z,1.5,.4,1.5);bx(g.struct,beton,x,-.6,z,.3,1.2,.3);for(let n=0;n<3;n++)bx(g.struct,beton,x,n*H+1.25,z,.3,2.5,.3)}));
+for(let n=0;n<=3;n++){const y=n*H-(n?.25:.15);ZA.forEach(z=>bx(g.struct,beton,0,y,z,15.3,.42,.25));XA.forEach(x=>bx(g.struct,beton,x,y,0,.25,.42,9.3));if(n)[[-5,-2.25],[0,-2.25],[5,-2.25],[-5,2.25],[5,2.25],[0,2.25]].forEach(p=>bx(g.struct,beton,p[0],n*H-.08,p[1],4.98,.16,4.48))}
+/* architecture */
+bx(g.archi,mat(0xdedcd9),0,-.05,0,16.6,.3,10.6);
+const pan=(n,cx,cz,len,rot,type)=>{const G=new T.Group(),y=n*H;G.position.set(cx,y,cz);G.rotation.y=rot;const w=type==='porte'?1.8:2.2,b=type==='porte'?.1:.95,t=2.35,c=(len-w)/2;
+ bx(G,mur,-(w+c)/2,1.5,0,c,3,.22);bx(G,mur,(w+c)/2,1.5,0,c,3,.22);if(b>.2)bx(G,mur,0,b/2,0,w,b,.22);bx(G,mur,0,(t+3)/2,0,w,3-t,.22);
+ bx(G,type==='porte'?bois:vitre,0,(b+t)/2,-.02,w,t-b,.06);bx(G,cadre,0,(b+t)/2,.02,.06,t-b,.1);bx(G,cadre,0,t,.02,w,.07,.12);bx(G,cadre,0,b,.05,w+.15,.07,.24);G.traverse(o=>{});g.archi.add(G)};
+for(let n=0;n<3;n++){[-5,0,5].forEach(x=>{pan(n,x,4.5,5,0,x===0&&!n?'porte':'f');pan(n,x,-4.5,5,Math.PI,'f')});[-2.25,2.25].forEach(z=>{pan(n,7.5,z,4.5,Math.PI/2,'f');pan(n,-7.5,z,4.5,-Math.PI/2,'f')});
+ bx(g.archi,n<2?murO:cadre,0,(n+1)*H,0,15.5,.18,9.5);
+ if(n){bx(g.archi,mat(0xdedcd9),0,n*H,5.2,5,.18,1.4);bx(g.archi,cadre,0,n*H+1,5.88,5,.06,.06);for(let i=0;i<=16;i++)bx(g.archi,cadre,-2.47+i*.309,n*H+.55,5.88,.035,.9,.035)}}
+bx(g.archi,mur,0,9.45,4.55,15.4,.75,.18);bx(g.archi,mur,0,9.45,-4.55,15.4,.75,.18);bx(g.archi,mur,7.6,9.45,0,.18,.75,9.2);bx(g.archi,mur,-7.6,9.45,0,.18,.75,9.2);bx(g.archi,mur,-5,10.1,-2.2,3,2,2.6);bx(g.archi,cadre,-5,11.15,-2.2,3.4,.14,3);
+bx(g.archi,mat(0xdedcd9),0,-.12,7,2.2,.12,3.6);
+/* ferraillage : 4 filants et cadres par poteau, filants de poutres, quadrillage des semelles */
+{const P=[],C=[],s=(A,a,b,c,d,e,f)=>A.push(a,b,c,d,e,f);
+XA.forEach(x=>ZA.forEach(z=>{for(const i of[-.11,.11])for(const j of[-.11,.11])s(P,x+i,-1.45,z+j,x+i,9.3,z+j);
+ for(let y=-1;y<9;y+=(y%3+3)%3<.7||y%3>2?.18:.32){const a=.12;s(C,x-a,y,z-a,x+a,y,z-a);s(C,x+a,y,z-a,x+a,y,z+a);s(C,x+a,y,z+a,x-a,y,z+a);s(C,x-a,y,z+a,x-a,y,z-a)}
+ for(let i=-.65;i<=.66;i+=.2){s(P,x+i,-1.5,z-.68,x+i,-1.5,z+.68);s(P,x-.68,-1.48,z+i,x+.68,-1.48,z+i)}}));
+for(let n=0;n<=3;n++){const y=n*H-(n?.25:.15);for(const h of[-.16,.16])for(const e of[-.09,.09]){ZA.forEach(z=>s(P,-7.6,y+h,z+e,7.6,y+h,z+e));XA.forEach(x=>s(P,x+e,y+h,-4.6,x+e,y+h,4.6))}
+ ZA.forEach(z=>{for(let x=-7.3;x<7.4;x+=.3){s(C,x,y-.17,z-.1,x,y+.17,z-.1);s(C,x,y-.17,z+.1,x,y+.17,z+.1)}})}
+[[P,0x111111],[C,0x2f6fae]].forEach(([A,c])=>{const q=new T.BufferGeometry();q.setAttribute('position',new T.Float32BufferAttribute(A,3));g.fer.add(new T.LineSegments(q,new T.LineBasicMaterial({color:new T.Color(c).convertSRGBToLinear()})))})}
+/* terrain et axes */
+const sol=new T.Mesh(new T.CylinderGeometry(12.6,11.9,.7,72),mat(0xb9cbae));sol.position.y=-.55;sol.receiveShadow=true;g.sol.add(sol);
+
+const ax=new T.Group();sc.add(ax);const et=(t,x,z)=>{const c=document.createElement('canvas');c.width=c.height=96;const k=c.getContext('2d');k.fillStyle='#fff';k.beginPath();k.arc(48,48,44,0,7);k.fill();k.lineWidth=5;k.strokeStyle='#262626';k.stroke();k.fillStyle='#000';k.font='700 50px Arial';k.textAlign='center';k.textBaseline='middle';k.fillText(t,48,51);const s=new T.Sprite(new T.SpriteMaterial({map:Object.assign(new T.CanvasTexture(c),{encoding:T.sRGBEncoding})}));s.scale.set(1.15,1.15,1);s.position.set(x,.1,z);ax.add(s)};
+XA.forEach((x,i)=>et('ABCD'[i],x,8));ZA.forEach((z,i)=>et(i+1+'',-10.2,z));
+let mode='struct';const pose=m=>{mode=m;g.archi.visible=m==='archi';g.fer.visible=m==='fer';g.struct.visible=true;ax.visible=m!=='archi';g.sol.visible=m==='archi';beton.transparent=m==='fer';beton.opacity=m==='fer'?.16:1;beton.depthWrite=m!=='fer';beton.needsUpdate=true;trait.opacity=m==='fer'?.18:.75;su.castShadow=m!=='fer';document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));dirty=true};
+let a=.62,h=.3,dirty=true,drag=null,vis=true,last=0;const calme=matchMedia('(prefers-reduced-motion:reduce)').matches;let auto=!calme;
+document.getElementById('modes').onclick=e=>{const b=e.target.closest('button');if(b)pose(b.dataset.m)};
+box.onpointerdown=e=>{drag=[e.clientX,e.clientY,a,h];auto=false;box.setPointerCapture(e.pointerId)};box.onpointermove=e=>{if(!drag)return;a=drag[2]-(e.clientX-drag[0])*.008;h=Math.max(.05,Math.min(1.2,drag[3]+(e.clientY-drag[1])*.005));dirty=true};box.onpointerup=box.onpointercancel=()=>drag=null;
+const taille=()=>{const w=box.clientWidth,k=box.clientHeight;if(!w||!k)return;re.setSize(w,k);cam.aspect=w/k;cam.updateProjectionMatrix();dirty=true};new ResizeObserver(taille).observe(box);
+new IntersectionObserver(r=>vis=r[0].isIntersecting).observe(box);
+const vue=t=>{requestAnimationFrame(vue);if(!vis)return;if(auto){a+=Math.min(50,t-last)*.00012;dirty=true}last=t;if(!dirty)return;dirty=false;const d=Math.max(41,45/Math.min(1.25,cam.aspect));cam.position.set(Math.sin(a)*Math.cos(h)*d,3.200+Math.sin(h)*d,Math.cos(a)*Math.cos(h)*d);cam.lookAt(0,3.200,0);re.render(sc,cam)};
+pose('struct');taille();requestAnimationFrame(vue);box.classList.add('on');
+}catch(e){console.warn('Vue 3D indisponible',e)}
+</script>
+
+</body>
+</html>
