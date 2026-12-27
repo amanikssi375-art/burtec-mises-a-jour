@@ -1,8 +1,8 @@
 {
  "produit": "BURTEC 2026 V2",
- "version": "2.0os",
- "date": "2026-12-22",
- "notes": "- Cartouche par défaut des présentations : cartouche BURTEC des planches de structure, repris à l'identique.\n- Dessin et modification du modèle dans une fenêtre active de plan.\n- Fenêtre rectangulaire : élévations nord, sud, est, ouest et coupes proposées.\n- Ctrl+Z / Ctrl+Y sur la feuille : annule ou rétablit la dernière modification du modèle.",
+ "version": "2.0ou",
+ "date": "2026-12-27",
+ "notes": "- Repérage pendant le dessin : en passant sur l'extrémité d'un élément, le point est repéré (croix verte) et une ligne guide horizontale ou verticale en part ; le curseur s'y accroche.\n- Le curseur se pose au croisement de la ligne guide et de l'horizontale ou de la verticale du point de départ, ou au croisement de deux lignes guides.",
  "fichiers": [
   {
    "chemin": "ACadSharp.dll",
@@ -108,9 +108,9 @@
   },
   {
    "chemin": "BurtecModelisation.dll",
-   "taille": 16157696,
-   "sha256": "8c4220d16c8d1c1402b42a3171821748416e8054b2a206551667ebd18996ccf5",
-   "gz": 5624227
+   "taille": 16160256,
+   "sha256": "2c6e1e321ae62a8cd910ae0beb6cd38772556711d33a04994fd930a6b35be419",
+   "gz": 5625738
   },
   {
    "chemin": "BurtecPlanning.App.dll",
