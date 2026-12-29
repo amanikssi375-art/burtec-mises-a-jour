@@ -1,8 +1,8 @@
 {
  "produit": "BURTEC 2026 V2",
- "version": "2.0oz",
+ "version": "2.0pb",
  "date": "2026-12-29",
- "notes": "- Bulle de mesure éditable : sélectionnez un élément, cliquez dans sa bulle et modifiez directement ses cotes (longueur et angle d'une ligne ; rayon et diamètre d'un cercle ; rayon et angles d'un arc ; demi-axes et orientation d'une ellipse ; longueur et largeur d'un rectangle). Entrée applique, Échap annule, Ctrl+Z revient en arrière.\n- Ajuster / Prolonger par zone : tous les traits traversés par la zone sont traités en une fois.\n- Sélection par fenêtre : seuls les traits réellement touchés sont pris.",
+ "notes": "- Options : « Raccorder le pied des murs à la pente du support d'appui » : le pied des murs suit l'arase du dallage, du radier ou de la dalle sur lequel ils reposent, pente comprise.\n- Options : « Raccorder la tête des murs à la pente au-dessus » : la tête des murs suit la sous-face de la toiture ou l'arase de la dalle en pente qui les couvre (pignons, rampants).\n- Chaque mur peut s'écarter de l'option (propriétés › Pente du mur : Selon les options / Oui / Non).\n- Bulle de mesure éditable (lignes, cercles, arcs, ellipses, rectangles).",
  "fichiers": [
   {
    "chemin": "ACadSharp.dll",
@@ -108,9 +108,9 @@
   },
   {
    "chemin": "BurtecModelisation.dll",
-   "taille": 16174592,
-   "sha256": "63e348872b41001a61c1ef6e7ac0e3a4415fafc24b721b1c118fe611f14bc24a",
-   "gz": 5634787
+   "taille": 16186368,
+   "sha256": "39dbce45d468b1e30a6bbf89f74e75ea86edd19089cc09526f3aa08c10912257",
+   "gz": 5637493
   },
   {
    "chemin": "BurtecPlanning.App.dll",
