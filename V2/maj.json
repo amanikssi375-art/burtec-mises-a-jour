@@ -1,8 +1,8 @@
 {
  "produit": "BURTEC 2026 V2",
- "version": "2.0ox",
+ "version": "2.0oz",
  "date": "2026-12-29",
- "notes": "- Ajuster / Prolonger : cliquez dans le vide puis tracez une zone ; tous les traits qu'elle traverse sont ajustés (ou prolongés) en une fois.\n- Sélection par zone : seuls les traits réellement touchés par la zone sont pris.\n- Dessin : points bleus des raccords masqués ; mises à jour par GitHub ou Netlify ; lignes guides du repérage.",
+ "notes": "- Bulle de mesure éditable : sélectionnez un élément, cliquez dans sa bulle et modifiez directement ses cotes (longueur et angle d'une ligne ; rayon et diamètre d'un cercle ; rayon et angles d'un arc ; demi-axes et orientation d'une ellipse ; longueur et largeur d'un rectangle). Entrée applique, Échap annule, Ctrl+Z revient en arrière.\n- Ajuster / Prolonger par zone : tous les traits traversés par la zone sont traités en une fois.\n- Sélection par fenêtre : seuls les traits réellement touchés sont pris.",
  "fichiers": [
   {
    "chemin": "ACadSharp.dll",
@@ -108,9 +108,9 @@
   },
   {
    "chemin": "BurtecModelisation.dll",
-   "taille": 16166400,
-   "sha256": "85516b93d9ba4cce625963fd01c6c4e35df84fec7e0e0767d18fbdc462414d2a",
-   "gz": 5629107
+   "taille": 16174592,
+   "sha256": "63e348872b41001a61c1ef6e7ac0e3a4415fafc24b721b1c118fe611f14bc24a",
+   "gz": 5634787
   },
   {
    "chemin": "BurtecPlanning.App.dll",
