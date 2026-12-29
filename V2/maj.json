@@ -1,8 +1,8 @@
 {
  "produit": "BURTEC 2026 V2",
- "version": "2.0pb",
+ "version": "2.0pc",
  "date": "2026-12-29",
- "notes": "- Options : « Raccorder le pied des murs à la pente du support d'appui » : le pied des murs suit l'arase du dallage, du radier ou de la dalle sur lequel ils reposent, pente comprise.\n- Options : « Raccorder la tête des murs à la pente au-dessus » : la tête des murs suit la sous-face de la toiture ou l'arase de la dalle en pente qui les couvre (pignons, rampants).\n- Chaque mur peut s'écarter de l'option (propriétés › Pente du mur : Selon les options / Oui / Non).\n- Bulle de mesure éditable (lignes, cercles, arcs, ellipses, rectangles).",
+ "notes": "- Raccord du pied des murs aux supports : le pied suit maintenant chaque cassure ou changement de pente sous le mur (plusieurs dallages, radier puis dalle…).\n- Murs courbes : pied et tête suivent aussi les pentes (support, toiture, dalle en pente), ainsi que les murs en arc à pied ou tête inclinés.\n- Options : raccord du pied des murs au support d'appui et de la tête à la pente au-dessus (toiture, dalle) ; réglage mur par mur.\n- Bulle de mesure éditable (lignes, cercles, arcs, ellipses, rectangles).",
  "fichiers": [
   {
    "chemin": "ACadSharp.dll",
@@ -108,9 +108,9 @@
   },
   {
    "chemin": "BurtecModelisation.dll",
-   "taille": 16186368,
-   "sha256": "39dbce45d468b1e30a6bbf89f74e75ea86edd19089cc09526f3aa08c10912257",
-   "gz": 5637493
+   "taille": 16189952,
+   "sha256": "1c0cb06a6bb5db7ec62a15e28cb9ff9c47fda056ebc4cf639a87225fd5f30e99",
+   "gz": 5638103
   },
   {
    "chemin": "BurtecPlanning.App.dll",
