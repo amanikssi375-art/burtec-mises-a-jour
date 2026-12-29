@@ -1,8 +1,8 @@
 {
  "produit": "BURTEC 2026 V2",
- "version": "2.0ov",
- "date": "2026-12-27",
- "notes": "- Dessin : les points bleus des raccords entre traits ne s'affichent plus ; les autres symboles de contraintes n'apparaissent que sur les éléments sélectionnés.\n- Mises à jour : si le serveur GitHub ne répond pas, le logiciel passe automatiquement par la copie Netlify (burtec-mises-a-jour.netlify.app).\n- Repérage pendant le dessin : lignes guides depuis les extrémités des éléments déjà dessinés.",
+ "version": "2.0ox",
+ "date": "2026-12-29",
+ "notes": "- Ajuster / Prolonger : cliquez dans le vide puis tracez une zone ; tous les traits qu'elle traverse sont ajustés (ou prolongés) en une fois.\n- Sélection par zone : seuls les traits réellement touchés par la zone sont pris.\n- Dessin : points bleus des raccords masqués ; mises à jour par GitHub ou Netlify ; lignes guides du repérage.",
  "fichiers": [
   {
    "chemin": "ACadSharp.dll",
@@ -108,9 +108,9 @@
   },
   {
    "chemin": "BurtecModelisation.dll",
-   "taille": 16161280,
-   "sha256": "38863e0a88d159b7efe042ac6134e6ac12d887436198d533b03b5c4f6805a00e",
-   "gz": 5626141
+   "taille": 16166400,
+   "sha256": "85516b93d9ba4cce625963fd01c6c4e35df84fec7e0e0767d18fbdc462414d2a",
+   "gz": 5629107
   },
   {
    "chemin": "BurtecPlanning.App.dll",
