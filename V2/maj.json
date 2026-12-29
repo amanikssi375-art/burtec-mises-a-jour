@@ -1,8 +1,8 @@
 {
  "produit": "BURTEC 2026 V2",
- "version": "2.0ou",
+ "version": "2.0ov",
  "date": "2026-12-27",
- "notes": "- Repérage pendant le dessin : en passant sur l'extrémité d'un élément, le point est repéré (croix verte) et une ligne guide horizontale ou verticale en part ; le curseur s'y accroche.\n- Le curseur se pose au croisement de la ligne guide et de l'horizontale ou de la verticale du point de départ, ou au croisement de deux lignes guides.",
+ "notes": "- Dessin : les points bleus des raccords entre traits ne s'affichent plus ; les autres symboles de contraintes n'apparaissent que sur les éléments sélectionnés.\n- Mises à jour : si le serveur GitHub ne répond pas, le logiciel passe automatiquement par la copie Netlify (burtec-mises-a-jour.netlify.app).\n- Repérage pendant le dessin : lignes guides depuis les extrémités des éléments déjà dessinés.",
  "fichiers": [
   {
    "chemin": "ACadSharp.dll",
@@ -108,9 +108,9 @@
   },
   {
    "chemin": "BurtecModelisation.dll",
-   "taille": 16160256,
-   "sha256": "2c6e1e321ae62a8cd910ae0beb6cd38772556711d33a04994fd930a6b35be419",
-   "gz": 5625738
+   "taille": 16161280,
+   "sha256": "38863e0a88d159b7efe042ac6134e6ac12d887436198d533b03b5c4f6805a00e",
+   "gz": 5626141
   },
   {
    "chemin": "BurtecPlanning.App.dll",
